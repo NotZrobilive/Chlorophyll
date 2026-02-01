@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/greta/Dokumentumok/Chlorophyll Engine/build",
+  "command": "/usr/bin/c++ -I\"/home/greta/Dokumentumok/Chlorophyll Engine\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/vendor\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/vendor/stb_image\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/Core\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/World\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/Physics\" -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/Chlorophyll_Engine.dir/src/main.cpp.o -c \"/home/greta/Dokumentumok/Chlorophyll Engine/src/main.cpp\"",
+  "file": "/home/greta/Dokumentumok/Chlorophyll Engine/src/main.cpp",
+  "output": "/home/greta/Dokumentumok/Chlorophyll Engine/build/CMakeFiles/Chlorophyll_Engine.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/greta/Dokumentumok/Chlorophyll Engine/build",
+  "command": "/usr/bin/c++ -I\"/home/greta/Dokumentumok/Chlorophyll Engine\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/vendor\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/vendor/stb_image\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/Core\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/World\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/Physics\" -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/Chlorophyll_Engine.dir/src/Game.cpp.o -c \"/home/greta/Dokumentumok/Chlorophyll Engine/src/Game.cpp\"",
+  "file": "/home/greta/Dokumentumok/Chlorophyll Engine/src/Game.cpp",
+  "output": "/home/greta/Dokumentumok/Chlorophyll Engine/build/CMakeFiles/Chlorophyll_Engine.dir/src/Game.cpp.o"
+},
+{
+  "directory": "/home/greta/Dokumentumok/Chlorophyll Engine/build",
+  "command": "/usr/bin/c++ -I\"/home/greta/Dokumentumok/Chlorophyll Engine\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/vendor\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/vendor/stb_image\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/Core\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/World\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/Physics\" -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/Chlorophyll_Engine.dir/src/Shader.cpp.o -c \"/home/greta/Dokumentumok/Chlorophyll Engine/src/Shader.cpp\"",
+  "file": "/home/greta/Dokumentumok/Chlorophyll Engine/src/Shader.cpp",
+  "output": "/home/greta/Dokumentumok/Chlorophyll Engine/build/CMakeFiles/Chlorophyll_Engine.dir/src/Shader.cpp.o"
+},
+{
+  "directory": "/home/greta/Dokumentumok/Chlorophyll Engine/build",
+  "command": "/usr/bin/c++ -I\"/home/greta/Dokumentumok/Chlorophyll Engine\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/vendor\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/vendor/stb_image\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/Core\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/World\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/Physics\" -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/Chlorophyll_Engine.dir/src/Vendor.cpp.o -c \"/home/greta/Dokumentumok/Chlorophyll Engine/src/Vendor.cpp\"",
+  "file": "/home/greta/Dokumentumok/Chlorophyll Engine/src/Vendor.cpp",
+  "output": "/home/greta/Dokumentumok/Chlorophyll Engine/build/CMakeFiles/Chlorophyll_Engine.dir/src/Vendor.cpp.o"
+},
+{
+  "directory": "/home/greta/Dokumentumok/Chlorophyll Engine/build",
+  "command": "/usr/bin/c++ -I\"/home/greta/Dokumentumok/Chlorophyll Engine\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/vendor\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/vendor/stb_image\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/Core\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/World\" -I\"/home/greta/Dokumentumok/Chlorophyll Engine/src/Physics\" -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/Chlorophyll_Engine.dir/src/Core/Camera.cpp.o -c \"/home/greta/Dokumentumok/Chlorophyll Engine/src/Core/Camera.cpp\"",
+  "file": "/home/greta/Dokumentumok/Chlorophyll Engine/src/Core/Camera.cpp",
+  "output": "/home/greta/Dokumentumok/Chlorophyll Engine/build/CMakeFiles/Chlorophyll_Engine.dir/src/Core/Camera.cpp.o"
+}
+]

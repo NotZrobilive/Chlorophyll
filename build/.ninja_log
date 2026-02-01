@@ -1,0 +1,23 @@
+# ninja log v6
+17	4952	1765372155014414667	CMakeFiles/Chlorophyll_Engine.dir/src/Core/Camera.cpp.o	9a9fa4ab10a7ffa1
+16	7384	1765372155013303081	CMakeFiles/Chlorophyll_Engine.dir/src/Shader.cpp.o	a4a307c5df6bf178
+17	5833	1765372155013997802	CMakeFiles/Chlorophyll_Engine.dir/src/Vendor.cpp.o	8ed95ee12d18af1e
+30	2215	1765378436185355342	CMakeFiles/Chlorophyll_Engine.dir/src/main.cpp.o	a53655ba3f36225c
+6195	6714	1765379746047474669	Chlorophyll_Engine	b56a7366e81f86c0
+20	6193	1765379739872473878	CMakeFiles/Chlorophyll_Engine.dir/src/Game.cpp.o	6e86284cad970a33
+34	6493	1765380666973020453	CMakeFiles/Chlorophyll_Engine.dir/src/Game.cpp.o	6e86284cad970a33
+6493	6995	1765380673431956261	Chlorophyll_Engine	b56a7366e81f86c0
+38	5522	1765381382942474239	CMakeFiles/Chlorophyll_Engine.dir/src/Game.cpp.o	6e86284cad970a33
+5524	5824	1765381388428452062	Chlorophyll_Engine	b56a7366e81f86c0
+35	5473	1765382007327456131	CMakeFiles/Chlorophyll_Engine.dir/src/Game.cpp.o	6e86284cad970a33
+5474	5858	1765382012767394186	Chlorophyll_Engine	b56a7366e81f86c0
+19	5168	1765382111752249334	CMakeFiles/Chlorophyll_Engine.dir/src/Game.cpp.o	6e86284cad970a33
+5171	5538	1765382116904193707	Chlorophyll_Engine	b56a7366e81f86c0
+37	5731	1765382291772499784	CMakeFiles/Chlorophyll_Engine.dir/src/Game.cpp.o	6e86284cad970a33
+5732	6132	1765382297467450238	Chlorophyll_Engine	b56a7366e81f86c0
+21	2095	1765382702207557504	CMakeFiles/Chlorophyll_Engine.dir/src/main.cpp.o	a53655ba3f36225c
+23	5181	1765382702208557498	CMakeFiles/Chlorophyll_Engine.dir/src/Game.cpp.o	6e86284cad970a33
+5181	5505	1765382707366526741	Chlorophyll_Engine	b56a7366e81f86c0
+36	2130	1765383514041613366	CMakeFiles/Chlorophyll_Engine.dir/src/main.cpp.o	a53655ba3f36225c
+38	5317	1765383514043613358	CMakeFiles/Chlorophyll_Engine.dir/src/Game.cpp.o	6e86284cad970a33
+5317	5679	1765383519322591227	Chlorophyll_Engine	b56a7366e81f86c0

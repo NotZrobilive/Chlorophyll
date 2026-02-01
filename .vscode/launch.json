@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C/C++ Debug",
+            "type": "cppdbg",
+            // ... (other settings like program, args, miDebuggerPath)
+
+            // --- CRUCIAL FIX ---
+            // Forces the game to run from the build directory
+            "cwd": "${workspaceFolder}/build",
+            // --- CRUCIAL FIX ---
+
+            "request": "launch"
+        }
+    ]
+}

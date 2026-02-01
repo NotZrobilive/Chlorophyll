@@ -1,0 +1,3 @@
+/home/greta/Dokumentumok/Chlorophyll Engine/build/CMakeFiles/Chlorophyll_Engine.dir
+/home/greta/Dokumentumok/Chlorophyll Engine/build/CMakeFiles/edit_cache.dir
+/home/greta/Dokumentumok/Chlorophyll Engine/build/CMakeFiles/rebuild_cache.dir
